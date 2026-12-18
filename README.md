@@ -1,2 +1,4 @@
 # minesweeper-v16
-Blockerman's Minesweeper solver v16 (Delta/Android) — restored original solver with blue guess highlight, percentage billboard, and unflag watcher.
+Blockerman's Minesweeper solver
+
+Lets be real, hacking is banable in almost every game, use this at ur own risk, Blockerman's minesweeper has an anticheat.
